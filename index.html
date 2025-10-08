@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Registration System - Meet Savani</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>User Registration System</h1>
+            <p>Created by Meet Savani</p>
+        </div>
+        
+        <div class="form-container">
+            <h2>User Registration Form</h2>
+        
+        <form action="process_registration.php" method="POST">
+            <div class="form-group">
+                <label for="firstName">First Name <span class="required">*</span></label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lastName">Last Name <span class="required">*</span></label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone">
+            </div>
+            
+            <div class="form-group">
+                <label for="password">Password <span class="required">*</span></label>
+                <input type="password" id="password" name="password" required minlength="6">
+            </div>
+            
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password <span class="required">*</span></label>
+                <input type="password" id="confirmPassword" name="confirmPassword" required minlength="6">
+            </div>
+            
+            <input type="submit" value="Register">
+        </form>
+        
+            <div class="view-link">
+                <a href="view_registrations.php" class="btn btn-primary">View All Registrations</a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Meet Savani - Web Development Practice 6</p>
+        </div>
+    </div>
+    <script src="js/basic_script.js"></script>
+</body>
+</html>
